@@ -1,0 +1,13 @@
+{
+  "signing_secret_file": "/absolute/path/to/local/signing-secret",
+  "team_id": "TEXAMPLE",
+  "app_id": "AEXAMPLE",
+  "routes": [
+    {
+      "name": "device",
+      "prefix": "device_",
+      "url": "https://backend.example.com/interactions",
+      "token_file": "/absolute/path/to/local/backend-token"
+    }
+  ]
+}

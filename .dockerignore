@@ -1,0 +1,8 @@
+**
+!gateway/
+!gateway/*.py
+!tests/
+!tests/*.py
+!Dockerfile
+**/__pycache__/
+**/*.pyc
